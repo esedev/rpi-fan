@@ -1,0 +1,15 @@
+[Unit]
+Description=RPi-fan Service
+
+[Service]
+Type=simple
+ExecStart=/home/segi/.local/bin/rpi-fan ctrl
+Restart=always
+#Environment=
+#ProtectSystem=full
+#PrivateDevices=yes
+#PrivateTmp=yes
+#NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,17 @@
+[package]
+edition = "2024"
+name = "rpi-fan"
+version = "0.5.0"
+
+[dependencies]
+anyhow = "1.0"
+dotenv = "0.15"
+rppal = "0.22"
+simple-signal = "1.1"
+thiserror = "2"
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
