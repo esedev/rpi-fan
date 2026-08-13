@@ -1,0 +1,15 @@
+#+TITLE: README
+#+STARTUP: showall
+
+* Prepare Raspberry PI
++ edit =/boot/config.txt= add line 'dtoverlay=pwm-2chan' to enable *pwm* on =P18=
++ reboot
+
+* Schema
+#+CAPTION: connection diagram
+#+NAME: schema
+[[./doc/schema.jpg]]
+
+#+CAPTION: Transistor 2N2222B 331
+#+NAME: transistor
+[[./doc/transistor.jpg]]
